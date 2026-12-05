@@ -1,0 +1,1 @@
+<label class="search-field">@include('icon', ['name' => 'search'])<input type="search" name="q" value="{{ is_string(request('q')) ? request('q') : '' }}" placeholder="{{ $placeholder ?? 'Search…' }}" aria-label="{{ $placeholder ?? 'Search' }}"></label>

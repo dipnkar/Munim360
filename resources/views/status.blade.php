@@ -1,0 +1,1 @@
+<span class="badge {{ match ($status) { 'Paid', 'In stock', 'Active' => 'badge-good', 'Partial', 'Low stock', 'Unpaid' => 'badge-warn', 'Out of stock' => 'badge-danger', default => 'badge-neutral' } }}">{{ $status }}</span>
