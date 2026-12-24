@@ -1,7 +1,7 @@
 # Munim360
 
 Munim360 is a single-location inventory and billing app built with Laravel 12, MySQL, Blade, Tailwind CSS, Alpine.js, ApexCharts and Lucide. It includes quick billing, stock history, supplier purchases, customer invoices, partial payments, returns, expenses, and reports.
-
+Developer - Dipankar Raulo 
 ## Local setup
 
 Use PHP 8.2 or later with `pdo_mysql`, `mbstring`, `dom`, `fileinfo` and `zip`, plus Composer, Node.js 20 or later, and a MySQL database. Create a database and grant a dedicated application user access to it.
